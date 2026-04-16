@@ -1,0 +1,10 @@
+[project]
+name = "devportal-api"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = [
+    "commitizen>=4.13.10",
+    "pre-commit>=4.5.1",
+]
